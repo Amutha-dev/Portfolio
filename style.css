@@ -1,0 +1,90 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    line-height: 1.6;
+}
+
+header {
+    background: #222;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+section {
+    padding: 40px;
+}
+
+#home {
+    background: #f4f4f4;
+    text-align: center;
+}
+
+ul {
+    list-style: none;
+}
+
+.project {
+    background: #eee;
+    padding: 15px;
+    margin: 15px 0;
+}
+
+.btn {
+    background: #222;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+}
+
+.footer {
+    background-color: #222; /* dark blue */
+    color: #e5e7eb;
+    text-align: center;
+    padding: 30px 10px;
+  }
+  
+  .footer p {
+    margin-bottom: 10px;
+    font-size: 16px;
+  }
+  
+  .social-links a {
+    color: #e5e7eb;
+    font-size: 28px;
+    margin: 0 12px;
+    transition: transform 0.3s ease, color 0.3s ease;
+    font-size: large;
+  }
+  
+  .social-links a:hover {
+    transform: scale(1.2);
+  }
+  
+  .social-links a:first-child:hover {
+    color: #0A66C2; /* LinkedIn */
+  }
+  
+  .social-links a:last-child:hover {
+    color: #171515; /* GitHub */
+  }
+  
+  .footer .copyright {
+    margin-top: 15px;
+    font-size: 14px;
+    color: #9ca3af;
+  }
+  
